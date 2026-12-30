@@ -4,8 +4,9 @@
 <meta name="claude:search" content="Programme d'entraînement à la maison de 14 jours, 30 minutes par jour, pour réussir des pull-ups. On ouvre la séance du jour, on suit des démos animées de chaque exercice, on coche et on lance un chrono de repos. Page framboise et rose, avec un petit personnage animé. Aussi : appli de sport, workout tracker, programme full body.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..125,400..800&display=swap">
 <style>
-:root{color-scheme:light dark;--bg:light-dark(#fff,#1d0a14);--ink:light-dark(#2a0c1b,#ffeaf0);--soft:light-dark(#ffe1ea,#3a1526);--mut:light-dark(#77475b,#d3a3b5);--main:#c9184f;--link:light-dark(#b3123f,#ff94b2);--ok:light-dark(#007a72,#4fd6cb);--okink:light-dark(#fff,#06211f)}
-:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+:root{color-scheme:light;--bg:#fff;--ink:#2a0c1b;--soft:#ffe1ea;--mut:#77475b;--main:#c9184f;--link:#b3123f;--ok:#007a72;--okink:#fff}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--bg:#1d0a14;--ink:#ffeaf0;--soft:#3a1526;--mut:#d3a3b5;--main:#c9184f;--link:#ff94b2;--ok:#4fd6cb;--okink:#06211f}}
+:root[data-theme=light]{color-scheme:light;--bg:#fff;--ink:#2a0c1b;--soft:#ffe1ea;--mut:#77475b;--main:#c9184f;--link:#b3123f;--ok:#007a72;--okink:#fff}:root[data-theme=dark]{color-scheme:dark;--bg:#1d0a14;--ink:#ffeaf0;--soft:#3a1526;--mut:#d3a3b5;--main:#c9184f;--link:#ff94b2;--ok:#4fd6cb;--okink:#06211f}
 *{box-sizing:border-box;min-width:0}
 body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 Archivo,system-ui,sans-serif;overflow-x:clip;padding-bottom:104px}
 h1,h2,h3,p{margin:0}h1,h2,h3{font-stretch:115%;font-weight:800;line-height:1.08}
@@ -55,7 +56,7 @@ article h3{font-size:20px}.r{font-size:18px;font-weight:700;color:var(--link)}
 <style>
 #tm{position:fixed;inset:auto 0 0;background:var(--ink);color:var(--bg);padding:10px max(16px,4vw) calc(10px + env(safe-area-inset-bottom,0px));display:flex;gap:8px;align-items:center;justify-content:center;z-index:5}
 #tm output{font-size:28px;font-weight:800;font-variant-numeric:tabular-nums;min-width:82px;line-height:1.1}#tm output span{display:block;font-size:13px;font-weight:500}
-#tm button{border-radius:12px;padding:0 14px;background:color-mix(in srgb,var(--bg) 18%,transparent);font-weight:700}
+#tm button{border-radius:12px;padding:0 14px;background:#8886;background:color-mix(in srgb,var(--bg) 18%,transparent);font-weight:700}
 </style>
 <div id="tm" role="group" aria-label="Chrono"><output id="tt">0:45</output><button data-t="45">45 s</button><button data-t="120">2 min</button><button id="stop">Stop</button></div>
 <script>{
